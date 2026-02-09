@@ -1,0 +1,224 @@
+{
+  "clinic": {
+    "name": "Floss & Gloss",
+    "logo": "logo.png",
+    "tagline": "Your Best Smile Starts Here",
+    "description": "Experience world-class dental care in a warm, welcoming environment. Our team of experts is dedicated to giving you the healthy, beautiful smile you deserve.",
+    "foundedYear": 2010,
+    "patientsServed": "1,000+",
+    "yearsExperience": "5+",
+    "satisfactionRate": "100%"
+  },
+  "contact": {
+    "phone": "+91 9599266648",
+    "email": "hello@flossandgloss.com",
+    "address": {
+      "street": "22 Dispur, Suite 100",
+      "city": "Guwahati",
+      "state": "Assam",
+      "zip": "781002"
+    }
+  },
+  "hours": {
+    "weekdays": "Monday - Friday: 8:00 AM - 6:00 PM",
+    "saturday": "Saturday: 9:00 AM - 4:00 PM",
+    "sunday": "Sunday: Closed"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/p/Floss-and-Gloss-Dental-Clinic-61557955906389/",
+    "instagram": "https://www.instagram.com/",
+    "twitter": "twitter.com/home"
+  },
+  "services": [
+    {
+      "title": "General Dentistry",
+      "description": "Routine checkups, cleanings, and preventative care to keep your smile healthy for years to come.",
+      "icon": "Stethoscope",
+      "color": "bg-blue-500",
+      "items": [
+        {
+          "name": "Oral Exams",
+          "description": "We carefully examine your teeth, gums, and mouth to detect early signs of cavities, gum disease, or other concerns. This helps prevent problems before they become serious."
+        },
+        {
+          "name": "Professional Cleaning",
+          "description": "Our gentle cleaning removes plaque, tartar, and stains that brushing can't reach. It keeps your teeth healthy, fresh, and bright."
+        },
+        {
+          "name": "Digital X-Rays",
+          "description": "We use safe, low-radiation digital X-rays to see hidden issues beneath the surface. This allows accurate diagnosis and precise treatment planning."
+        },
+        {
+          "name": "Fillings",
+          "description": "We repair cavities using natural-looking fillings that blend with your teeth. Our whitening treatments safely brighten your smile for visible results."
+        }
+      ]
+    },
+    {
+      "title": "Cosmetic Dentistry",
+      "description": "Transform your smile with professional whitening, veneers, and aesthetic bonding treatments.",
+      "icon": "Sparkles",
+      "color": "bg-purple-500",
+      "items": [
+        {
+          "name": "Teeth Whitening",
+          "description": "We repair cavities using natural-looking fillings that blend with your teeth. Our whitening treatments safely brighten your smile for visible results."
+        },
+        {
+          "name": "Porcelain Veneers",
+          "description": "Thin, custom-made shells are placed over the front of teeth to improve shape, color, and alignment. They create a flawless, natural-looking smile."
+        },
+        {
+          "name": "Dental Bonding",
+          "description": "A tooth-colored resin is applied to fix chips, gaps, or discoloration. It's a quick, painless way to enhance your smile."
+        },
+        {
+          "name": "Smile Makeovers",
+          "description": "We design a personalized smile plan using advanced cosmetic treatments. Invisalign straightens teeth discreetly with clear, comfortable aligners."
+        }
+      ]
+    },
+    {
+      "title": "Orthodontics",
+      "description": "Straighten your teeth with modern solutions including Invisalign and clear ceramic braces.",
+      "icon": "Activity",
+      "color": "bg-teal-500",
+      "items": [
+        {
+          "name": "Invisalign",
+          "description": "We design a personalized smile plan using advanced cosmetic treatments. Invisalign straightens teeth discreetly with clear, comfortable aligners."
+        },
+        {
+          "name": "Clear Braces",
+          "description": "Clear braces gently straighten teeth with minimal visibility. Dental implants replace missing teeth with strong, natural-looking permanent solutions."
+        },
+        {
+          "name": "Custom Retainers",
+          "description": "Retainers help maintain your teeth alignment after orthodontic treatment. Each retainer is custom-made for long-term results."
+        },
+        {
+          "name": "Bite Correction",
+          "description": "We correct bite issues to improve comfort and jaw function. Gentle kids checkups ensure healthy dental development from an early age."
+        }
+      ]
+    },
+    {
+      "title": "Restorative Care",
+      "description": "Repair damaged teeth and restore full function with crowns, bridges, and dental implants.",
+      "icon": "Wrench",
+      "color": "bg-orange-500",
+      "items": [
+        {
+          "name": "Dental Implants",
+          "description": "Clear braces gently straighten teeth with minimal visibility. Dental implants replace missing teeth with strong, natural-looking permanent solutions."
+        },
+        {
+          "name": "Crowns & Bridges",
+          "description": "Crowns restore damaged teeth, while bridges replace missing ones. Both are custom-made to match your natural smile perfectly."
+        },
+        {
+          "name": "Root Canals",
+          "description": "We remove infected tissue from inside the tooth to relieve pain and save the tooth. The procedure is safe, comfortable, and effective."
+        },
+        {
+          "name": "Dentures",
+          "description": "Custom dentures restore missing teeth and improve chewing and speech. They are designed for comfort, fit, and natural appearance."
+        }
+      ]
+    },
+    {
+      "title": "Pediatric Dentistry",
+      "description": "Gentle, compassionate care designed specifically for children and teenagers.",
+      "icon": "Heart",
+      "color": "bg-pink-500",
+      "items": [
+        {
+          "name": "Kids Checkups",
+          "description": "We correct bite issues to improve comfort and jaw function. Gentle kids checkups ensure healthy dental development from an early age."
+        },
+        {
+          "name": "Dental Sealants",
+          "description": "Protective sealants are applied to back teeth to prevent cavities. This quick, painless treatment is especially helpful for children."
+        },
+        {
+          "name": "Fluoride Treatment",
+          "description": "Fluoride strengthens tooth enamel and helps prevent decay. It's a simple treatment that adds an extra layer of protection."
+        },
+        {
+          "name": "Emergency Care",
+          "description": "We provide prompt care for dental emergencies like pain, injury, or swelling. Our priority is to relieve discomfort and treat the issue quickly."
+        }
+      ]
+    }
+  ],
+  "team": [
+    {
+      "name": "Dr. Ankeeta Sarma",
+      "role": "Lead Dentist & Founder",
+      "bio": "With over 15 years of experience, Dr. Mitchell specializes in cosmetic and restorative dentistry.",
+      "image": null
+    },
+    {
+      "name": "Dr. Smita Changmai",
+      "role": "Orthodontist",
+      "bio": "Board-certified orthodontist with expertise in Invisalign and modern alignment techniques.",
+      "image": null
+    },
+    {
+      "name": "Dr. D. Handique",
+      "role": "Pediatric Dentist",
+      "bio": "Passionate about creating positive dental experiences for children of all ages.",
+      "image": null
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Romen Romen",
+      "rating": 5,
+      "text": "Extremely clean and hygienic with very good ambience and friendly doctors.",
+      "treatment": "Cosmetic Dentistry"
+    },
+    {
+      "name": "B.Lyndoh.",
+      "rating": 5,
+      "text": "I did my teeth treatment here and i am extremely happy with the outcome.",
+      "treatment": "Pediatric Care"
+    },
+    {
+      "name": "Gayatri Verma",
+      "rating": 5,
+      "text": "The staff was super friendly, and the dentist, Dr. Ankita was really nice.",
+      "treatment": "Invisalign"
+    }
+  ],
+  "features": [
+    {
+      "title": "Expert Team",
+      "description": "Board-certified dentists with decades of combined experience.",
+      "icon": "Award",
+      "image": "icon-expert-team.png"
+    },
+    {
+      "title": "Modern Technology",
+      "description": "State-of-the-art equipment for precise, comfortable treatments.",
+      "icon": "Zap",
+      "image": "icon-modern-tech.png"
+    },
+    {
+      "title": "Flexible Scheduling",
+      "description": "Evening and weekend appointments to fit your busy life.",
+      "icon": "Clock",
+      "image": "icon-brighter-smile.png"
+    },
+    {
+      "title": "Comfort First",
+      "description": "Relaxing environment with amenities for a stress-free visit.",
+      "icon": "Heart",
+      "image": "icon-smile-first.png"
+    }
+  ],
+  "footer": {
+    "credit": "Built with <3 for Floss&GlossClinic",
+    "creditLink": "https://pfolios.com"
+  }
+}
